@@ -1,0 +1,12 @@
+# Runtime data lives in ~/.local/state/noctalia/plugins/data/, never here,
+# but guard against accidental copies of credentials/tokens.
+session.json
+*.secret
+.env
+
+# Editors / OS
+*~
+*.swp
+.DS_Store
+.vscode/
+.idea/
