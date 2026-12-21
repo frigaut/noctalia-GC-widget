@@ -7,11 +7,11 @@
 id = "frigaut/libre-glucose"
 name = "Libre Glucose"
 version = "0.2.0"
-plugin_api = 47
+plugin_api = 32
 author = "frigaut"
 license = "MIT"
 dependencies = ["libsecret"]
-tags = ["health", "glucose", "monitoring"]
+tags = ["bar", "indicator", "service", "utility"]
 icon = "droplet"
 description = "Current FreeStyle Libre glucose level and trend arrow from LibreLinkUp."
 
